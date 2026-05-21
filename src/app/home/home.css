@@ -1,0 +1,21 @@
+:host {
+  display: block;
+  margin: 12px 0;
+}
+
+.panel {
+  padding: 12px;
+  border-radius: 10px;
+  background: #eef5ff;
+}
+
+.shared-title {
+  margin: 0 0 8px;
+  color: #1e3a8a;
+  font-size: 20px;
+}
+
+.info {
+  margin: 0;
+  color: #1f2937;
+}

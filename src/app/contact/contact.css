@@ -1,0 +1,23 @@
+:host {
+  display: block;
+  margin: 12px 0;
+}
+
+.contact-box {
+  border: 2px solid #0f766e;
+  border-radius: 12px;
+  padding: 14px;
+  background: #f0fdfa;
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.15);
+}
+
+.shared-title {
+  margin: 0 0 8px;
+  color: #134e4a;
+  font-size: 20px;
+}
+
+.info {
+  margin: 4px 0;
+  color: #0f172a;
+}
